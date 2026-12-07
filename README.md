@@ -1,1 +1,1 @@
-# RADIM_genomic_reports
+# RADIM-genomic-reports
